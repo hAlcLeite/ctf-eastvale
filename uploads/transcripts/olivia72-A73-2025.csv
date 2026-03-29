@@ -1,0 +1,14 @@
+Student,Olivia Moore
+Program,B.Sc. Biology
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+MAT101,Calculus I,3,C+,2.3
+HIS100,World History,3,B+,3.3
+PHY101,Physics I,4,B+,3.3
+PSY110,Intro to Psychology,3,A+,4.0
+ECO101,Microeconomics,3,C,2.0
+CSC210,Data Structures,3,B,3.0
+
+Total Credits,19
+Cumulative GPA,3.0

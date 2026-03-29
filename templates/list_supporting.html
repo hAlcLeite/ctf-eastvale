@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Your Supporting Documents{% endblock %}
+{% block content %}
+<div class="container">
+  <h2>Your Supporting Documents</h2>
+  {% if files %}
+  <ul>
+    {% for f in files %}
+      <li><a href="{{ url_for('get_support_file', fname=f) }}">{{ f }}</a></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>No supporting documents uploaded yet.</p>
+  {% endif %}
+  <p><a href="{{ url_for('upload_supporting') }}">Upload more</a> |
+     <a href="{{ url_for('dashboard') }}">Back to Dashboard</a></p>
+</div>
+{% endblock %}

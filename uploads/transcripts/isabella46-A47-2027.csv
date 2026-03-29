@@ -1,0 +1,14 @@
+Student,Isabella Martin
+Program,B.Sc. Computer Science
+Admission Year,2028
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,A+,4.0
+CSC210,Data Structures,3,C+,2.3
+ECO101,Microeconomics,3,B-,2.7
+PSY110,Intro to Psychology,3,C+,2.3
+PHY101,Physics I,4,F,0.0
+MAT101,Calculus I,3,A,4.0
+
+Total Credits,19
+Cumulative GPA,2.42

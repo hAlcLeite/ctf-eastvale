@@ -1,0 +1,14 @@
+Student,Alex Wilson
+Program,B.Sc. Computer Systems Engineering
+Admission Year,2028
+
+Course Code,Course Name,Credits,Grade,Grade Points
+HIS100,World History,3,B,3.0
+ECO101,Microeconomics,3,D,1.0
+ENG101,English Composition,3,A-,3.7
+CSC210,Data Structures,3,B-,2.7
+PSY110,Intro to Psychology,3,C+,2.3
+PHY101,Physics I,4,B+,3.3
+
+Total Credits,19
+Cumulative GPA,2.7

@@ -1,0 +1,20 @@
+version: '3.9'
+
+services:
+  unirecords:
+    build: .
+    container_name: unirecords_ctf
+    ports:
+      - "7000:7000"
+    volumes:
+      - ./instance:/app/instance       # persistent DB
+      - ./uploads:/app/uploads         # persistent uploads
+      - ./migrations:/app/migrations   # optional: persist migrations if needed
+      - ./support:/app/support         # optional: persist scripts/tools
+      - ./tools:/app/tools             # optional: persist scripts/tools
+    environment:
+      UNIRECORDS_DB: /app/instance/unirecords.db
+      SECRET_KEY: "supersecretkey"
+      ROBOTS_UA_TOKEN: "Secure-Audit"
+      UPLOADS_DIR: /app/uploads
+      FLASK_ENV: development

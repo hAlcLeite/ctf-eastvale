@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Record: {{ rec['title'] }}</h2>
+<p>Owner: {{ rec['owner_name'] }} ({{ rec['owner_username'] }})</p>
+<p>Details: {{ rec['details'] }}</p>
+{% if rec['transcript_path'] %}
+  <p>Transcript: <a href="{{ url_for('files') }}?path={{ rec['transcript_path'] }}">{{ rec['transcript_path'] }}</a></p>
+{% endif %}
+<p><a href="{{ url_for('dashboard') }}">Back</a></p>
+{% endblock %}

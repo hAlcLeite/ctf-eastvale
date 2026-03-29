@@ -1,0 +1,15 @@
+Student,Michael Davis
+Program,B.A. Psychology
+Admission Year,2024
+
+Course Code,Course Name,Credits,Grade,Grade Points
+HIS100,World History,3,F,0.0
+CSC110,Intro to Programming,3,C,2.0
+PSY110,Intro to Psychology,3,A-,3.7
+ECO101,Microeconomics,3,A-,3.7
+CSC210,Data Structures,3,A-,3.7
+PHY101,Physics I,4,C+,2.3
+ENG101,English Composition,3,C+,2.3
+
+Total Credits,22
+Cumulative GPA,2.52

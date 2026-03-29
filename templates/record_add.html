@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Add New Transcript{% endblock %}
+
+{% block content %}
+<section class="auth-viewport">
+  <div class="auth-card">
+    <h2>Add New Transcript</h2>
+
+    <p class="note">
+      Each applicant can have a maximum of <strong>5 transcripts</strong>.<br>
+      Each transcript can include up to <strong>10 courses</strong>.
+    </p>
+
+    <form method="post" class="auth-form">
+      <label class="form-row">
+        <span class="label">Year</span>
+        <input name="year" type="number" min="2000" max="2100" required>
+      </label>
+
+
+      <h3>Courses</h3>
+
+      <div id="courses">
+        <div class="course-row">
+          <input name="course_code[]" placeholder="Code (e.g. ENG4U)" required>
+          <input name="course_name[]" placeholder="Course Name" required>
+          <input name="credits[]" type="number" min="1" max="10" placeholder="Credits" required>
+          <input name="grade[]" placeholder="Grade (e.g. 92, A+)" required>
+        </div>
+      </div>
+
+      <button type="button" id="add-course" class="btn secondary" style="margin-top:8px;">
+        + Add another course
+      </button>
+
+      <div class="form-row" style="margin-top:16px;">
+        <button class="btn primary" type="submit">Save Transcript</button>
+        <a href="{{ url_for('dashboard') }}" class="btn secondary">Cancel</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script>
+(function() {
+  const addBtn = document.getElementById("add-course");
+  const container = document.getElementById("courses");
+
+  if (!addBtn || !container) {
+    return;
+  }
+
+  addBtn.addEventListener("click", function() {
+    const rows = container.querySelectorAll(".course-row");
+    const count = rows.length;
+
+    if (count >= 10) {
+      alert("You can only add up to 10 courses per transcript.");
+      return;
+    }
+
+    const template = rows[0];
+    const clone = template.cloneNode(true);
+
+    // clear values in cloned inputs
+    clone.querySelectorAll("input").forEach(function(input) {
+      input.value = "";
+    });
+
+    container.appendChild(clone);
+  });
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,13 @@
+Student,Amelia Wilson
+Program,B.Com. Accounting
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PSY110,Intro to Psychology,3,B,3.0
+CSC210,Data Structures,3,C+,2.3
+CSC110,Intro to Programming,3,A+,4.0
+ECO101,Microeconomics,3,A,4.0
+PHY101,Physics I,4,B-,2.7
+
+Total Credits,16
+Cumulative GPA,3.17

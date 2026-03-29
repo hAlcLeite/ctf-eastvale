@@ -1,0 +1,5 @@
+
+python-dotenv>=0.21
+Flask==2.3.3
+Flask-Limiter==2.9.0
+Werkzeug==2.3.7

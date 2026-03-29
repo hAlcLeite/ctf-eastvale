@@ -1,0 +1,15 @@
+Student,John Martin
+Program,M.Eng. Software Engineering
+Admission Year,2024
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ENG101,English Composition,3,C+,2.3
+CSC110,Intro to Programming,3,B+,3.3
+PSY110,Intro to Psychology,3,B,3.0
+PHY101,Physics I,4,C+,2.3
+MAT101,Calculus I,3,A+,4.0
+HIS100,World History,3,B,3.0
+ECO101,Microeconomics,3,F,0.0
+
+Total Credits,22
+Cumulative GPA,2.55

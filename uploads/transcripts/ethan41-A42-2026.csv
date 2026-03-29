@@ -1,0 +1,13 @@
+Student,Ethan Johnson
+Program,B.A. Economics
+Admission Year,2027
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PHY101,Physics I,4,D,1.0
+CSC110,Intro to Programming,3,F,0.0
+HIS100,World History,3,F,0.0
+CSC210,Data Structures,3,B+,3.3
+MAT101,Calculus I,3,D,1.0
+
+Total Credits,16
+Cumulative GPA,1.06

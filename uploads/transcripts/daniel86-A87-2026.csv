@@ -1,0 +1,14 @@
+Student,Daniel Taylor
+Program,M.Sc. Data Analytics
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PHY101,Physics I,4,C,2.0
+HIS100,World History,3,A,4.0
+ENG101,English Composition,3,D,1.0
+PSY110,Intro to Psychology,3,A,4.0
+MAT101,Calculus I,3,B+,3.3
+CSC110,Intro to Programming,3,A-,3.7
+
+Total Credits,19
+Cumulative GPA,2.95

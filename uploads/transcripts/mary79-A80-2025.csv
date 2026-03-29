@@ -1,0 +1,15 @@
+Student,Mary Brown
+Program,B.Sc. Biology
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ECO101,Microeconomics,3,C,2.0
+ENG101,English Composition,3,C-,1.7
+MAT101,Calculus I,3,C-,1.7
+PSY110,Intro to Psychology,3,C-,1.7
+CSC110,Intro to Programming,3,B,3.0
+PHY101,Physics I,4,C+,2.3
+CSC210,Data Structures,3,C,2.0
+
+Total Credits,22
+Cumulative GPA,2.07

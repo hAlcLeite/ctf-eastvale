@@ -1,0 +1,27 @@
+name: "Eastvale University Portal"
+author: "CCUBED CTF"
+category: web
+description:
+  Welcome to Eastvale University's online admissions portal! The university relies on this web application to manage student applications, profiles, and academic records. Eastvale recently upgraded their web app, but it seems some bugs are still present... Can you uncover the hidden secrets and exploit the vulnerabilities lurking within the portal?
+
+flags:
+  - type: static
+    content: "CCUBED_CTF{SQL!_INJ3CT10N_select*9aB!}"
+    data:
+      type: regex
+  - type: static
+    content: "CCUBED_CTF{1nf0_D1scl0sur3RETRI3V3D/Adm1n}"
+    data:
+      type: regex
+  - type: static
+    content: "CCUBED_CTF{1D0R_3xpl01t_Succ3ss!_Acc3ss_Gr4nt3d1$}"
+    data:
+      type: regex
+  - type: static
+    content: "CCUBED_CTF{TR4V3R$AL_ALLOWED_MAX_UP2-escape_attempt}"
+    data:
+      type: regex
+
+image: eastvale-university
+ports:
+  7000: http

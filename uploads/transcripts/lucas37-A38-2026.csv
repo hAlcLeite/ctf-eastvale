@@ -1,0 +1,13 @@
+Student,Lucas Miller
+Program,B.Sc. Physics
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PHY101,Physics I,4,C-,1.7
+ENG101,English Composition,3,F,0.0
+MAT101,Calculus I,3,A-,3.7
+HIS100,World History,3,C-,1.7
+ECO101,Microeconomics,3,C,2.0
+
+Total Credits,16
+Cumulative GPA,1.81

@@ -1,0 +1,13 @@
+Student,Sarah Anderson
+Program,B.Sc. Computer Systems Engineering
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ECO101,Microeconomics,3,C+,2.3
+MAT101,Calculus I,3,A,4.0
+PHY101,Physics I,4,C-,1.7
+PSY110,Intro to Psychology,3,C+,2.3
+HIS100,World History,3,C-,1.7
+
+Total Credits,16
+Cumulative GPA,2.36

@@ -1,0 +1,14 @@
+Student,Olivia Rodriguez
+Program,M.Eng. Software Engineering
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PHY101,Physics I,4,C+,2.3
+ECO101,Microeconomics,3,C+,2.3
+PSY110,Intro to Psychology,3,B,3.0
+HIS100,World History,3,B+,3.3
+CSC210,Data Structures,3,C,2.0
+ENG101,English Composition,3,A+,4.0
+
+Total Credits,19
+Cumulative GPA,2.79

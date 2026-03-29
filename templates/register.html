@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Create Account — UniRecords{% endblock %}
+
+{% block content %}
+<section class="auth-viewport">
+  <div class="auth-card" role="region" aria-labelledby="register-heading">
+    <div class="auth-brand">
+      <img src="{{ url_for('static', filename='img/hero-img-2.svg') }}" alt="Eastvale / UniRecords logo" class="auth-logo">
+      <div>
+        <h2 id="register-heading">Create a UniRecords Account</h2>
+        <p class="muted">For Eastvale University Admissions</p>
+      </div>
+    </div>
+
+    <form method="post" class="auth-form" autocomplete="on" novalidate>
+      <label class="form-row">
+        <span class="label">Username</span>
+        <input name="username" type="text" required autofocus placeholder="e.g. jdoe">
+      </label>
+
+      <label class="form-row">
+        <span class="label">Email address</span>
+        <input name="email" type="email" required placeholder="e.g. jdoe@example.com">
+      </label>
+
+      <label class="form-row">
+        <span class="label">Password</span>
+        <input name="password" type="password" required minlength="8" placeholder="Choose a strong password">
+      </label>
+
+      <div class="form-row">
+        <button class="btn primary" type="submit">Create Account</button>
+      </div>
+
+      <div class="form-row form-footer">
+        <p class="muted">
+          Already registered?
+          <a href="{{ url_for('login') }}">Sign in</a>
+        </p>
+      </div>
+    </form>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,13 @@
+Student,Emma Miller
+Program,B.Com. Accounting
+Admission Year,2028
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ECO101,Microeconomics,3,A+,4.0
+MAT101,Calculus I,3,C-,1.7
+CSC210,Data Structures,3,A+,4.0
+PSY110,Intro to Psychology,3,B-,2.7
+PHY101,Physics I,4,B-,2.7
+
+Total Credits,16
+Cumulative GPA,3.0

@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}Edit Record — UniRecords{% endblock %}
+{% block content %}
+<section class="auth-viewport">
+  <div class="auth-card">
+    <h2>Edit Transcript</h2>
+    <p class="muted">Update your transcript. You must keep at least one course.</p>
+
+    <form method="post" class="auth-form">
+      <label class="form-row">
+        <span class="label">Year</span>
+        <input name="year" type="number" value="{{ year }}" required>
+      </label>
+
+
+      <h3>Courses</h3>
+      <table class="record-table" id="course-table">
+        <thead>
+          <tr>
+            <th>Course Code</th>
+            <th>Course Name</th>
+            <th>Credits</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% if courses %}
+            {% for c in courses %}
+            <tr>
+              <td><input name="course_code[]" value="{{ c[0] }}" required></td>
+              <td><input name="course_name[]" value="{{ c[1] }}" required></td>
+              <td><input name="credits[]" type="number" min="1" max="10" value="{{ c[2] }}" required></td>
+              <td><input name="grade[]" value="{{ c[3] }}" required></td>
+            </tr>
+            {% endfor %}
+          {% else %}
+            <tr>
+              <td><input name="course_code[]" required></td>
+              <td><input name="course_name[]" required></td>
+              <td><input name="credits[]" type="number" min="1" max="10" required></td>
+              <td><input name="grade[]" required></td>
+            </tr>
+          {% endif %}
+        </tbody>
+      </table>
+
+      <button type="button" class="btn secondary" onclick="addCourseRow()">+ Add another course</button>
+
+      <div class="form-row" style="margin-top: 16px;">
+        <button class="btn primary" type="submit">Save Changes</button>
+        <a class="btn secondary" href="{{ url_for('dashboard') }}">Cancel</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script>
+function addCourseRow() {
+  const tbody = document.querySelector('#course-table tbody');
+  const last = tbody.querySelector('tr:last-child');
+  const clone = last.cloneNode(true);
+  clone.querySelectorAll('input').forEach(i => i.value = '');
+  tbody.appendChild(clone);
+}
+</script>
+{% endblock %}

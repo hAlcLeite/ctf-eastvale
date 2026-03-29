@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% block title %}Applicant Onboarding — UniRecords{% endblock %}
+
+{% block content %}
+<section class="auth-viewport">
+  <div class="auth-card" role="region" aria-labelledby="onboard-heading">
+    <div class="auth-brand">
+      <img src="{{ url_for('static', filename='img/hero-img-2.svg') }}" alt="Eastvale / UniRecords logo" class="auth-logo">
+      <div>
+        <h2 id="onboard-heading">Complete Your Admission Profile</h2>
+        <p class="muted">Step 2 of 2 — Eastvale University Admissions</p>
+      </div>
+    </div>
+
+    <form method="post" class="auth-form" autocomplete="on" novalidate>
+      <!-- Personal Info -->
+      <h3 class="section-header">Personal Information</h3>
+      <label class="form-row">
+        <span class="label">First Name</span>
+        <input name="first_name" type="text" required placeholder="e.g. Jane">
+      </label>
+
+      <label class="form-row">
+        <span class="label">Last Name</span>
+        <input name="last_name" type="text" required placeholder="e.g. Doe">
+      </label>
+
+      <label class="form-row">
+        <span class="label">Date of Birth</span>
+        <input name="dob" type="date" required>
+      </label>
+
+      <label class="form-row">
+        <span class="label">Gender</span>
+        <select name="gender" required>
+          <option value="">Select...</option>
+          <option>Female</option>
+          <option>Male</option>
+          <option>Non-binary</option>
+          <option>Prefer not to say</option>
+        </select>
+      </label>
+
+      <!-- Contact Info -->
+      <h3 class="section-header">Contact Information</h3>
+      <label class="form-row">
+        <span class="label">Phone Number</span>
+        <input name="phone" type="tel" placeholder="+1 (613) 555-0123" required>
+      </label>
+
+      <label class="form-row">
+        <span class="label">Mailing Address</span>
+        <input name="address" type="text" placeholder="123 Elm Street, Ottawa, ON" required>
+      </label>
+
+      <label class="form-row">
+        <span class="label">City</span>
+        <input name="city" type="text" placeholder="e.g. Ottawa" required>
+      </label>
+
+      <label class="form-row">
+        <span class="label">Country of Citizenship</span>
+        <input name="country" type="text" placeholder="e.g. Canada" required>
+      </label>
+
+      <!-- Academic Info -->
+      <h3 class="section-header">Academic Background</h3>
+      <label class="form-row">
+        <span class="label">Intended Program of Study</span>
+        <select name="program" required>
+          <option value="">Select program...</option>
+          <option>B.Sc. Computer Systems Engineering</option>
+          <option>B.Eng. Electrical & Computer Engineering</option>
+          <option>B.A. Economics</option>
+          <option>M.Sc. Data Analytics</option>
+        </select>
+      </label>
+
+      <label class="form-row">
+        <span class="label">Graduation Year</span>
+        <input name="year" type="number" min="2024" max="2030" placeholder="e.g. 2026" required>
+      </label>
+
+      <label class="form-row">
+        <span class="label">High School</span>
+        <input name="previous_school" type="text" placeholder="e.g. Central High School">
+      </label>
+
+      <label class="form-row">
+        <span class="label">Highest Qualification</span>
+        <select name="qualification">
+          <option value="">Select...</option>
+          <option>High School Diploma</option>
+          <option>Associate Degree</option>
+          <option>Bachelor’s Degree</option>
+          <option>Master’s Degree</option>
+          <option>Other</option>
+        </select>
+      </label>
+
+      <label class="form-row">
+        <span class="label">GPA / Final Grade</span>
+        <input name="gpa" type="text" placeholder="e.g. 3.8 / 4.0">
+      </label>
+
+      <!-- Emergency Contact -->
+      <h3 class="section-header">Emergency Contact</h3>
+      <label class="form-row">
+        <span class="label">Contact Name</span>
+        <input name="emergency_name" type="text" placeholder="e.g. John Doe">
+      </label>
+
+      <label class="form-row">
+        <span class="label">Relationship</span>
+        <input name="emergency_relation" type="text" placeholder="e.g. Father / Guardian">
+      </label>
+
+      <label class="form-row">
+        <span class="label">Contact Phone</span>
+        <input name="emergency_phone" type="tel" placeholder="+1 (613) 555-0456">
+      </label>
+
+      <!-- Submit -->
+      <div class="form-row">
+        <button class="btn primary" type="submit">Save Profile</button>
+      </div>
+    </form>
+  </div>
+</section>
+{% endblock %}

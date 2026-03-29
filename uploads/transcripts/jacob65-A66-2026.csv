@@ -1,0 +1,15 @@
+Student,Jacob Williams
+Program,B.Sc. Biology
+Admission Year,2027
+
+Course Code,Course Name,Credits,Grade,Grade Points
+HIS100,World History,3,F,0.0
+PSY110,Intro to Psychology,3,C,2.0
+CSC110,Intro to Programming,3,C+,2.3
+CSC210,Data Structures,3,B+,3.3
+ECO101,Microeconomics,3,C,2.0
+MAT101,Calculus I,3,A+,4.0
+ENG101,English Composition,3,B,3.0
+
+Total Credits,21
+Cumulative GPA,2.37

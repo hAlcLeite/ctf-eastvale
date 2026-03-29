@@ -1,0 +1,14 @@
+Student,Alex Martin
+Program,B.Sc. Computer Science
+Admission Year,2028
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ENG101,English Composition,3,A-,3.7
+MAT101,Calculus I,3,A+,4.0
+PHY101,Physics I,4,B+,3.3
+CSC210,Data Structures,3,A-,3.7
+ECO101,Microeconomics,3,A-,3.7
+CSC110,Intro to Programming,3,B+,3.3
+
+Total Credits,19
+Cumulative GPA,3.6

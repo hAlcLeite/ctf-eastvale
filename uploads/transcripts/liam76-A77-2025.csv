@@ -1,0 +1,13 @@
+Student,Liam Martinez
+Program,B.A. Psychology
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC210,Data Structures,3,A,4.0
+HIS100,World History,3,C+,2.3
+ECO101,Microeconomics,3,C-,1.7
+MAT101,Calculus I,3,A+,4.0
+PSY110,Intro to Psychology,3,C-,1.7
+
+Total Credits,15
+Cumulative GPA,2.74

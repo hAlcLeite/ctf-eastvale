@@ -1,0 +1,14 @@
+Student,Ethan Anderson
+Program,M.Eng. Software Engineering
+Admission Year,2027
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PHY101,Physics I,4,B-,2.7
+PSY110,Intro to Psychology,3,C-,1.7
+HIS100,World History,3,B,3.0
+CSC210,Data Structures,3,B,3.0
+CSC110,Intro to Programming,3,F,0.0
+ENG101,English Composition,3,C-,1.7
+
+Total Credits,19
+Cumulative GPA,2.05

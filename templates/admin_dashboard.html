@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — UniRecords{% endblock %}
+
+{% block content %}
+<div class="container dashboard">
+  <header class="dashboard-header">
+    <div class="logo-title">
+      <img src="{{ url_for('static', filename='img/hero-img-2.svg') }}" alt="UniRecords logo" class="dash-logo">
+      <div>
+        <h1>UniRecords Admissions</h1>
+        <nav>
+          <a href="{{ url_for('index') }}">Home</a> |
+          <a href="{{ url_for('register') }}">Register</a> |
+          <a href="{{ url_for('dashboard') }}"><strong>Dashboard</strong></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <p class="note">
+    You can upload up to <b>5 transcripts</b>. Once you reach the limit, you’ll need to delete an old one to add a new one.
+  </p>
+
+  <section class="user-info">
+    <h2>Hi ({{ user.username }})</h2>
+    <h3>Your Application Information:</h3>
+    {% if profile %}
+      <p>{{ profile.first_name }} {{ profile.last_name }} — {{ profile.program }} ({{ profile.year }})</p>
+    {% else %}
+      <p>No profile found. <a href="{{ url_for('onboard') }}">Complete your onboarding</a>.</p>
+    {% endif %}
+  </section>
+
+  <section class="records-section">
+    <h3>Uploaded Transcripts</h3>
+    <p><a href="{{ url_for('add_record') }}" class="btn primary">+ Add New Record</a></p>
+
+    {% if records %}
+      <table class="record-table">
+        <thead>
+          <tr>
+            <th>File</th>
+            <th>Year</th>
+            <th>Visibility</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in records %}
+          <tr>
+            <td>{{ r.file_path.split('/')[-1] }}</td>
+            <td>{{ r.year }}</td>
+            <td>{{ r.visibility }}</td>
+            <td>
+              <a href="{{ url_for('view_record', b64user=b64, rid=r.id) }}" class="btn">View</a>
+              <a href="{{ url_for('edit_record', rid=r.id) }}" class="btn secondary">Edit</a>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    {% else %}
+      <p>No records yet. Add one above.</p>
+    {% endif %}
+  </section>
+
+  {% if user and user.role == 'admin' %}
+    <section class="admin-tools">
+      <h3>Admin Tools</h3>
+      <p>
+        <a href="{{ url_for('admin_search') }}" class="btn admin-btn">Admin Search Portal</a>
+        <a href="{{ url_for('admin') }}" class="btn secondary" style="margin-left:8px;">⚙️dmin Login</a>
+      </p>
+      <p class="muted">Use the Admin Search to test queries and manage admin-only data.</p>
+    </section>
+  {% endif %}
+
+  <footer class="dash-footer">
+    <a href="{{ url_for('logout') }}" class="btn danger">Logout</a>
+  </footer>
+</div>
+{% endblock %}

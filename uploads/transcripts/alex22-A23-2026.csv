@@ -1,0 +1,13 @@
+Student,Alex Thomas
+Program,B.Sc. Computer Science
+Admission Year,2027
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,F,0.0
+HIS100,World History,3,D,1.0
+PHY101,Physics I,4,A-,3.7
+PSY110,Intro to Psychology,3,F,0.0
+MAT101,Calculus I,3,A+,4.0
+
+Total Credits,16
+Cumulative GPA,1.86

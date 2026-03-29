@@ -1,0 +1,13 @@
+Student,Emma Thomas
+Program,B.Sc. Computer Systems Engineering
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ENG101,English Composition,3,B,3.0
+ECO101,Microeconomics,3,F,0.0
+PHY101,Physics I,4,C+,2.3
+CSC110,Intro to Programming,3,C,2.0
+MAT101,Calculus I,3,D,1.0
+
+Total Credits,16
+Cumulative GPA,1.7

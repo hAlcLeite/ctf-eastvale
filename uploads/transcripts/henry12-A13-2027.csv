@@ -1,0 +1,13 @@
+Student,Henry Anderson
+Program,B.Sc. Physics
+Admission Year,2027
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,C-,1.7
+HIS100,World History,3,C-,1.7
+ECO101,Microeconomics,3,C,2.0
+CSC210,Data Structures,3,B,3.0
+MAT101,Calculus I,3,B,3.0
+
+Total Credits,15
+Cumulative GPA,2.28

@@ -1,0 +1,13 @@
+Student,Ethan Perez
+Program,B.Sc. Computer Systems Engineering
+Admission Year,2028
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC210,Data Structures,3,C-,1.7
+HIS100,World History,3,A+,4.0
+MAT101,Calculus I,3,C,2.0
+ECO101,Microeconomics,3,B+,3.3
+ENG101,English Composition,3,A,4.0
+
+Total Credits,15
+Cumulative GPA,3.0

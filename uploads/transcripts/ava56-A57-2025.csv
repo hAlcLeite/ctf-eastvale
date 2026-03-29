@@ -1,0 +1,13 @@
+Student,Ava Thompson
+Program,B.Com. Accounting
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ENG101,English Composition,3,A+,4.0
+PSY110,Intro to Psychology,3,B-,2.7
+HIS100,World History,3,C+,2.3
+MAT101,Calculus I,3,A,4.0
+CSC210,Data Structures,3,B+,3.3
+
+Total Credits,15
+Cumulative GPA,3.26

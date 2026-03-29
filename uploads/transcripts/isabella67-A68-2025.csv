@@ -1,0 +1,13 @@
+Student,Isabella Anderson
+Program,B.Sc. Computer Science
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ENG101,English Composition,3,A-,3.7
+PSY110,Intro to Psychology,3,C+,2.3
+HIS100,World History,3,C,2.0
+PHY101,Physics I,4,C+,2.3
+ECO101,Microeconomics,3,B-,2.7
+
+Total Credits,16
+Cumulative GPA,2.58

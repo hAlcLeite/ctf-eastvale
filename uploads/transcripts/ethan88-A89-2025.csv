@@ -1,0 +1,15 @@
+Student,Ethan Martin
+Program,B.Com. Accounting
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+MAT101,Calculus I,3,B-,2.7
+HIS100,World History,3,A+,4.0
+CSC110,Intro to Programming,3,A+,4.0
+PSY110,Intro to Psychology,3,B-,2.7
+ENG101,English Composition,3,C-,1.7
+ECO101,Microeconomics,3,C+,2.3
+PHY101,Physics I,4,C-,1.7
+
+Total Credits,22
+Cumulative GPA,2.68

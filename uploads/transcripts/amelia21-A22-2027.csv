@@ -1,0 +1,15 @@
+Student,Amelia Martin
+Program,B.A. Psychology
+Admission Year,2028
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PSY110,Intro to Psychology,3,D,1.0
+HIS100,World History,3,A,4.0
+ENG101,English Composition,3,D,1.0
+ECO101,Microeconomics,3,B,3.0
+MAT101,Calculus I,3,F,0.0
+CSC210,Data Structures,3,A+,4.0
+CSC110,Intro to Programming,3,C+,2.3
+
+Total Credits,21
+Cumulative GPA,2.19

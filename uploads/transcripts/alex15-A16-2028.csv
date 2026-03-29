@@ -1,0 +1,13 @@
+Student,Alex Jones
+Program,B.A. Psychology
+Admission Year,2028
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,B-,2.7
+ENG101,English Composition,3,C-,1.7
+HIS100,World History,3,C+,2.3
+MAT101,Calculus I,3,B+,3.3
+PSY110,Intro to Psychology,3,A+,4.0
+
+Total Credits,15
+Cumulative GPA,2.8

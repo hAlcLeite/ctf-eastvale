@@ -1,0 +1,14 @@
+Student,Mia Martinez
+Program,B.Com. Accounting
+Admission Year,2027
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ECO101,Microeconomics,3,B-,2.7
+PSY110,Intro to Psychology,3,B+,3.3
+HIS100,World History,3,F,0.0
+CSC110,Intro to Programming,3,B,3.0
+MAT101,Calculus I,3,B+,3.3
+PHY101,Physics I,4,B+,3.3
+
+Total Credits,19
+Cumulative GPA,2.64

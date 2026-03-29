@@ -1,0 +1,14 @@
+Student,Emma Thompson
+Program,B.Com. Accounting
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PHY101,Physics I,4,C+,2.3
+HIS100,World History,3,A-,3.7
+ENG101,English Composition,3,B,3.0
+CSC210,Data Structures,3,B-,2.7
+PSY110,Intro to Psychology,3,B+,3.3
+MAT101,Calculus I,3,D,1.0
+
+Total Credits,19
+Cumulative GPA,2.65

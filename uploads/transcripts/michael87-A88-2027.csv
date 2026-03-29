@@ -1,0 +1,14 @@
+Student,Michael Taylor
+Program,B.Com. Accounting
+Admission Year,2027
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,C+,2.3
+PSY110,Intro to Psychology,3,B+,3.3
+ECO101,Microeconomics,3,A-,3.7
+ENG101,English Composition,3,A,4.0
+MAT101,Calculus I,3,C,2.0
+PHY101,Physics I,4,A-,3.7
+
+Total Credits,19
+Cumulative GPA,3.19

@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Login — UniRecords{% endblock %}
+
+{% block content %}
+<section class="auth-viewport">
+  <div class="auth-card" role="region" aria-labelledby="login-heading">
+    <div class="auth-brand">
+      <img src="{{ url_for('static', filename='img/hero-img-2.svg') }}" alt="Eastvale / UniRecords logo" class="auth-logo">
+      <div>
+        <h2 id="login-heading">Sign in to UniRecords</h2>
+        <p class="muted">Admissions portal — Eastvale University</p>
+      </div>
+    </div>
+
+    <form method="post" class="auth-form" autocomplete="on" novalidate>
+      <label class="form-row">
+        <span class="label">Username</span>
+        <input name="username" type="text" inputmode="text" required autofocus placeholder="e.g. jdoe">
+      </label>
+
+      <label class="form-row">
+        <span class="label">Password</span>
+        <input name="password" type="password" required placeholder="Your password">
+      </label>
+
+      <div class="form-row form-aux">
+        <label class="checkbox">
+          <input name="remember" type="checkbox">
+          <span>Remember me</span>
+        </label>
+        <a class="link-muted" href="{{ url_for('reset_request') }}">Forgot password?</a>
+      </div>
+
+      <div class="form-row">
+        <button class="btn primary" type="submit">Sign in</button>
+      </div>
+
+      <div class="form-row form-footer">
+        <p class="muted">New to UniRecords? <a href="{{ url_for('register') }}">Create an account</a></p>
+        <a>flag part 2 RETRI3V3D-/Adm1n</a>
+      </div>
+    </form>
+  </div>
+</section>
+{% endblock %}

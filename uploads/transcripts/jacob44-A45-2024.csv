@@ -1,0 +1,13 @@
+Student,Jacob Davis
+Program,B.Sc. Computer Science
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,A+,4.0
+PHY101,Physics I,4,B-,2.7
+ECO101,Microeconomics,3,B,3.0
+HIS100,World History,3,C+,2.3
+MAT101,Calculus I,3,D,1.0
+
+Total Credits,16
+Cumulative GPA,2.61

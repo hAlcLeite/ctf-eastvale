@@ -1,0 +1,13 @@
+Student,Sarah Jones
+Program,B.Eng. Electrical & Computer Engineering
+Admission Year,2024
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PHY101,Physics I,4,D,1.0
+MAT101,Calculus I,3,C,2.0
+ENG101,English Composition,3,C,2.0
+CSC110,Intro to Programming,3,B+,3.3
+ECO101,Microeconomics,3,A-,3.7
+
+Total Credits,16
+Cumulative GPA,2.31

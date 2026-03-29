@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Welcome — UniRecords{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <h1>Welcome to Eastvale University Admissions</h1>
+      <p class="lede">
+        Begin your journey at Eastvale University. Apply online, manage transcripts, and stay up to date with your admission status.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="{{ url_for('register') }}">Create Account</a>
+        <a class="btn secondary" href="{{ url_for('login') }}">Login</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="{{ url_for('static', filename='img/hero-img-2.svg') }}" alt="Eastvale University" class="hero-img">
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <h2>About Eastvale University</h2>
+  <p>
+    Eastvale University is a leading institution in applied sciences and innovation. With a vibrant campus culture and a commitment to research, Eastvale empowers students to achieve academic excellence and leadership.
+  </p>
+
+  <div class="info-grid">
+    <div>
+      <h3>Programs</h3>
+      <ul>
+        <li>B.Sc. Computer Systems Engineering</li>
+        <li>B.Eng. Electrical & Computer Engineering</li>
+        <li>B.A. Economics</li>
+        <li>M.Sc. Data Analytics</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Admissions</h3>
+      <p>Undergraduate and graduate intakes open for Fall 2025. International applicants are welcome.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:admissions@eastvale.edu">admissions@eastvale.edu</a><br>
+      Phone: +1 (613) 555-0123</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

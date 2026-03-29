@@ -1,0 +1,14 @@
+Student,John Brown
+Program,B.Sc. Biology
+Admission Year,2027
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC210,Data Structures,3,C,2.0
+PSY110,Intro to Psychology,3,C+,2.3
+CSC110,Intro to Programming,3,B-,2.7
+MAT101,Calculus I,3,C-,1.7
+ENG101,English Composition,3,C-,1.7
+PHY101,Physics I,4,D,1.0
+
+Total Credits,19
+Cumulative GPA,1.85

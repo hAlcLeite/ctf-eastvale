@@ -1,0 +1,16 @@
+Student,Sarah Miller
+Program,B.Sc. Computer Science
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+HIS100,World History,3,B,3.0
+CSC110,Intro to Programming,3,A-,3.7
+PHY101,Physics I,4,A,4.0
+PSY110,Intro to Psychology,3,A,4.0
+ECO101,Microeconomics,3,A-,3.7
+CSC210,Data Structures,3,D,1.0
+MAT101,Calculus I,3,B,3.0
+ENG101,English Composition,3,A,4.0
+
+Total Credits,25
+Cumulative GPA,3.33

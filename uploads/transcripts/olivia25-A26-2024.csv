@@ -1,0 +1,15 @@
+Student,Olivia Smith
+Program,M.Eng. Software Engineering
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC210,Data Structures,3,A-,3.7
+ECO101,Microeconomics,3,A-,3.7
+ENG101,English Composition,3,B+,3.3
+PSY110,Intro to Psychology,3,B,3.0
+PHY101,Physics I,4,A-,3.7
+HIS100,World History,3,B-,2.7
+MAT101,Calculus I,3,C+,2.3
+
+Total Credits,22
+Cumulative GPA,3.22

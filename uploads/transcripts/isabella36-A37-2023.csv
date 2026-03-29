@@ -1,0 +1,14 @@
+Student,Isabella Jones
+Program,B.Sc. Biology
+Admission Year,2024
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,A+,4.0
+ECO101,Microeconomics,3,A+,4.0
+HIS100,World History,3,C-,1.7
+PHY101,Physics I,4,C+,2.3
+ENG101,English Composition,3,B,3.0
+CSC210,Data Structures,3,B,3.0
+
+Total Credits,19
+Cumulative GPA,2.96

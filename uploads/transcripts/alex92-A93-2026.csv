@@ -1,0 +1,16 @@
+Student,Alex Anderson
+Program,B.Sc. Computer Science
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,D,1.0
+ECO101,Microeconomics,3,B+,3.3
+PSY110,Intro to Psychology,3,B+,3.3
+HIS100,World History,3,C+,2.3
+CSC210,Data Structures,3,B+,3.3
+MAT101,Calculus I,3,C,2.0
+PHY101,Physics I,4,A,4.0
+ENG101,English Composition,3,C-,1.7
+
+Total Credits,25
+Cumulative GPA,2.67

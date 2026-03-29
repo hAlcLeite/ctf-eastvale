@@ -1,0 +1,13 @@
+Student,Michael Perez
+Program,B.Sc. Biology
+Admission Year,2024
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PSY110,Intro to Psychology,3,A+,4.0
+CSC110,Intro to Programming,3,B,3.0
+MAT101,Calculus I,3,A-,3.7
+HIS100,World History,3,C-,1.7
+PHY101,Physics I,4,A-,3.7
+
+Total Credits,16
+Cumulative GPA,3.25

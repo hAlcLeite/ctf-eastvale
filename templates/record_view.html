@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Transcript for {{ owner['username'] }}</h2>
+
+<div class="transcript-meta">
+  <p><strong>Student:</strong> {{ student_name }}</p>
+  <p><strong>Program:</strong> {{ student_program }}</p>
+  <p><strong>Admission Year:</strong> {{ student_year }}</p>
+  <p><strong>Transcript Year:</strong> {{ record['year'] }}</p>
+  <p><strong>Visibility:</strong> {{ record['visibility'] }}</p>
+</div>
+
+<hr>
+
+{% if table_rows %}
+<h3>Courses</h3>
+<table border="1" cellspacing="0" cellpadding="5">
+  {% for row in table_rows %}
+  <tr>
+    {% for col in row %}
+    <td>{{ col }}</td>
+    {% endfor %}
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>No course data available.</p>
+{% endif %}
+
+{% if flag_lines %}
+  <hr>
+  <h4>Flags</h4>
+  <pre>{{ flag_lines | join('\n') }}</pre>
+{% endif %}
+
+<a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+{% endblock %}

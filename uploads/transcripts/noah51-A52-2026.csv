@@ -1,0 +1,14 @@
+Student,Noah Wilson
+Program,M.Eng. Software Engineering
+Admission Year,2027
+
+Course Code,Course Name,Credits,Grade,Grade Points
+MAT101,Calculus I,3,A+,4.0
+PSY110,Intro to Psychology,3,A-,3.7
+HIS100,World History,3,C-,1.7
+PHY101,Physics I,4,B,3.0
+ECO101,Microeconomics,3,A,4.0
+ENG101,English Composition,3,D,1.0
+
+Total Credits,19
+Cumulative GPA,2.91

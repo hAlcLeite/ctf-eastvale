@@ -1,0 +1,13 @@
+Student,Emma Johnson
+Program,B.Sc. Physics
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,C,2.0
+ENG101,English Composition,3,A-,3.7
+PSY110,Intro to Psychology,3,D,1.0
+ECO101,Microeconomics,3,D,1.0
+HIS100,World History,3,D,1.0
+
+Total Credits,15
+Cumulative GPA,1.74

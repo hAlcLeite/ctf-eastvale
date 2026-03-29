@@ -1,0 +1,15 @@
+Student,Liam Garcia
+Program,B.Eng. Electrical & Computer Engineering
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PSY110,Intro to Psychology,3,F,0.0
+MAT101,Calculus I,3,D,1.0
+PHY101,Physics I,4,B,3.0
+ENG101,English Composition,3,B,3.0
+HIS100,World History,3,B-,2.7
+ECO101,Microeconomics,3,B,3.0
+CSC210,Data Structures,3,C+,2.3
+
+Total Credits,22
+Cumulative GPA,2.18

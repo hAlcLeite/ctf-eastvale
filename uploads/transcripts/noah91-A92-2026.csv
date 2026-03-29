@@ -1,0 +1,13 @@
+Student,Noah Brown
+Program,B.Sc. Computer Science
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,B+,3.3
+PSY110,Intro to Psychology,3,B+,3.3
+MAT101,Calculus I,3,C-,1.7
+HIS100,World History,3,C,2.0
+CSC210,Data Structures,3,D,1.0
+
+Total Credits,15
+Cumulative GPA,2.26

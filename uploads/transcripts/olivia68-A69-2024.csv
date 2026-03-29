@@ -1,0 +1,14 @@
+Student,Olivia Rodriguez
+Program,B.A. Psychology
+Admission Year,2024
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC210,Data Structures,3,A+,4.0
+HIS100,World History,3,B+,3.3
+PSY110,Intro to Psychology,3,D,1.0
+ENG101,English Composition,3,A,4.0
+CSC110,Intro to Programming,3,B-,2.7
+MAT101,Calculus I,3,C+,2.3
+
+Total Credits,18
+Cumulative GPA,2.88

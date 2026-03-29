@@ -1,0 +1,15 @@
+Student,Ethan Moore
+Program,M.Eng. Software Engineering
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PSY110,Intro to Psychology,3,C,2.0
+HIS100,World History,3,F,0.0
+MAT101,Calculus I,3,A+,4.0
+PHY101,Physics I,4,F,0.0
+CSC110,Intro to Programming,3,A,4.0
+ECO101,Microeconomics,3,C-,1.7
+CSC210,Data Structures,3,A-,3.7
+
+Total Credits,22
+Cumulative GPA,2.1

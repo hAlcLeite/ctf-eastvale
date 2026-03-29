@@ -1,0 +1,16 @@
+Student,Daniel Garcia
+Program,B.Sc. Computer Systems Engineering
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC210,Data Structures,3,B,3.0
+PSY110,Intro to Psychology,3,C+,2.3
+ECO101,Microeconomics,3,A,4.0
+ENG101,English Composition,3,B,3.0
+HIS100,World History,3,C+,2.3
+CSC110,Intro to Programming,3,A,4.0
+PHY101,Physics I,4,B-,2.7
+MAT101,Calculus I,3,C,2.0
+
+Total Credits,25
+Cumulative GPA,2.9

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Admin Search — UniRecords{% endblock %}
+
+{% block content %}
+<section class="auth-viewport">
+  <div class="auth-card" role="region" aria-labelledby="admin-search-heading">
+    <div class="auth-brand">
+      <img src="{{ url_for('static', filename='img/hero-img-2.svg') }}" 
+           alt="UniRecords logo" class="auth-logo">
+      <div>
+        <h2 id="admin-search-heading">Admin Search</h2>
+      </div>
+    </div>
+
+    <form method="post" class="auth-form" autocomplete="off" novalidate>
+      <label class="form-row">
+        <span class="label">Search Query</span>
+        <input name="q" type="text" required placeholder="e.g. maintenance">
+      </label>
+
+      <div class="form-row">
+        <button class="btn primary" type="submit">Search</button>
+      </div>
+
+      <div class="form-row form-footer">
+      </div>
+    </form>
+
+    {% if results %}
+      <div class="form-row">
+        <h3>Results</h3>
+        <div class="results-box">
+          {% if results|length == 0 %}
+            <p class="muted">(no results)</p>
+          {% else %}
+            <ul>
+              {% for row in results %}
+                <li><strong>{{ row.id }}</strong>: {{ row.note }}</li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

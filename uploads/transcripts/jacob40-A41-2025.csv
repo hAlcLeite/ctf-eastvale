@@ -1,0 +1,13 @@
+Student,Jacob Moore
+Program,B.Sc. Biology
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC110,Intro to Programming,3,A-,3.7
+PSY110,Intro to Psychology,3,B+,3.3
+MAT101,Calculus I,3,A-,3.7
+ECO101,Microeconomics,3,C,2.0
+PHY101,Physics I,4,C,2.0
+
+Total Credits,16
+Cumulative GPA,2.88

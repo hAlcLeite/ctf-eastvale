@@ -1,0 +1,1 @@
+CCUBED_CTF{TR4V3R$AL_ALLOWED_MAX_UP2-escape_attempt}

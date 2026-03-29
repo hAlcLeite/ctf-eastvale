@@ -1,0 +1,14 @@
+Student,Henry Garcia
+Program,B.Sc. Computer Systems Engineering
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PHY101,Physics I,4,B-,2.7
+MAT101,Calculus I,3,C+,2.3
+CSC110,Intro to Programming,3,B+,3.3
+PSY110,Intro to Psychology,3,B-,2.7
+ECO101,Microeconomics,3,B-,2.7
+ENG101,English Composition,3,C,2.0
+
+Total Credits,19
+Cumulative GPA,2.62

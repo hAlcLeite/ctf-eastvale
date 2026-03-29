@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{% block title %}UniRecords Admissions{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+  </head>
+  <body class="site-bg">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="{{ url_for('index') }}">
+          <img src="{{ url_for('static', filename='img/hero-img-2.svg') }}" alt="UniRecords logo" class="logo">
+          <span class="brand-text">UniRecords Admissions</span>
+        </a>
+        <nav class="site-nav">
+          <a href="{{ url_for('index') }}">Home</a>
+          <a href="{{ url_for('register') }}">Register</a>
+          <a href="{{ url_for('login') }}">Login</a>
+        </nav>
+      </div>
+    </header>
+    <section class="flash-container">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          {% for category, msg in messages %}
+            <div class="flash {{ category }}">{{ msg }}</div>
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+    </section>
+
+    <main class="container content">
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© 2025 UniRecords — Eastvale University Admissions Portal</small>
+      </div>
+    </footer>
+  </body>
+</html>

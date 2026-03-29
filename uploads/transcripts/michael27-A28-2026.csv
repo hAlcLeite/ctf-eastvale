@@ -1,0 +1,13 @@
+Student,Michael Moore
+Program,M.Eng. Software Engineering
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ENG101,English Composition,3,C+,2.3
+PSY110,Intro to Psychology,3,B-,2.7
+CSC110,Intro to Programming,3,B+,3.3
+PHY101,Physics I,4,A-,3.7
+MAT101,Calculus I,3,C,2.0
+
+Total Credits,16
+Cumulative GPA,2.86

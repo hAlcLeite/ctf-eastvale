@@ -1,0 +1,13 @@
+Student,Ava Wilson
+Program,B.Sc. Computer Systems Engineering
+Admission Year,2025
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ENG101,English Composition,3,B+,3.3
+PHY101,Physics I,4,D,1.0
+ECO101,Microeconomics,3,B,3.0
+CSC110,Intro to Programming,3,C-,1.7
+HIS100,World History,3,B,3.0
+
+Total Credits,16
+Cumulative GPA,2.31

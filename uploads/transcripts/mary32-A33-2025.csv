@@ -1,0 +1,13 @@
+Student,Mary Martinez
+Program,B.A. Psychology
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+HIS100,World History,3,B-,2.7
+PHY101,Physics I,4,C-,1.7
+ENG101,English Composition,3,A+,4.0
+MAT101,Calculus I,3,B,3.0
+PSY110,Intro to Psychology,3,C-,1.7
+
+Total Credits,16
+Cumulative GPA,2.56

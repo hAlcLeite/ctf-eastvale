@@ -1,0 +1,14 @@
+Student,Emma Moore
+Program,B.Com. Accounting
+Admission Year,2028
+
+Course Code,Course Name,Credits,Grade,Grade Points
+ENG101,English Composition,3,C+,2.3
+CSC210,Data Structures,3,B-,2.7
+HIS100,World History,3,A-,3.7
+PHY101,Physics I,4,C-,1.7
+CSC110,Intro to Programming,3,C,2.0
+MAT101,Calculus I,3,B-,2.7
+
+Total Credits,19
+Cumulative GPA,2.47

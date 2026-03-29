@@ -1,0 +1,13 @@
+Student,Liam Taylor
+Program,B.A. Economics
+Admission Year,2024
+
+Course Code,Course Name,Credits,Grade,Grade Points
+CSC210,Data Structures,3,F,0.0
+ECO101,Microeconomics,3,F,0.0
+PSY110,Intro to Psychology,3,B+,3.3
+MAT101,Calculus I,3,A-,3.7
+HIS100,World History,3,C+,2.3
+
+Total Credits,15
+Cumulative GPA,1.86

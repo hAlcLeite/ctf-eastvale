@@ -1,0 +1,16 @@
+Student,Daniel Miller
+Program,B.A. Psychology
+Admission Year,2026
+
+Course Code,Course Name,Credits,Grade,Grade Points
+PHY101,Physics I,4,A-,3.7
+HIS100,World History,3,B-,2.7
+MAT101,Calculus I,3,D,1.0
+CSC110,Intro to Programming,3,C,2.0
+CSC210,Data Structures,3,B-,2.7
+ECO101,Microeconomics,3,B+,3.3
+ENG101,English Composition,3,B,3.0
+PSY110,Intro to Psychology,3,D,1.0
+
+Total Credits,25
+Cumulative GPA,2.48
